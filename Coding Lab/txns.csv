@@ -1,0 +1,9 @@
+txn_no,merchants,amount,statuses
+1,QuickMart,450,SUCCESS
+2,GadgetHub,18999,FAILED
+3,GadgetHub,23999,SUCCESS
+4,BookNook,799,SUCCESS
+5,FlyNow,6400,SUCCESS
+6,QuickMart,320,PENDING
+7,CafeBrew,180,PENDING
+8,GadgetHub,15499,PENDING
